@@ -1,0 +1,6 @@
+Pillow
+scikit-image
+scikit-learn
+faiss-cpu
+opencv-python
+tk  # 如果使用的是Python3，通常已经包含在标准库中
